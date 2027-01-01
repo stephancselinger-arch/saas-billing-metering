@@ -402,3 +402,5 @@ Covers all four pricing models, every aggregation type, idempotent ingestion, an
 <!-- Last updated: 2026-12-29 -->
 
 <!-- Last updated: 2026-12-31 -->
+
+<!-- Last updated: 2027-01-01 -->
